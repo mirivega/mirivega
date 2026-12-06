@@ -1,0 +1,56 @@
+[
+  {
+    "id": "testimony-growth",
+    "number": "01",
+    "sticker": "ALMA 32",
+    "title": "How does a testimony grow?",
+    "subtitle": "A question about small beginnings",
+    "tagline": "curiosity can be a beginning",
+    "teaser": "I believed in Jesus Christ and Heavenly Father, but often felt disconnected from attending church.",
+    "image": "/images/temple-friends-group.jpeg",
+    "alt": "Mimi with friends outside a temple during a visit.",
+    "caption": "A temple visit with friends.",
+    "perspective": "I grew up Catholic and believed in Jesus Christ and Heavenly Father, but I often felt disconnected from attending church. The churches I attended held Mass in different ways, and I didn’t understand much beyond the central teachings about Jesus Christ and Heavenly Father. When I was 16, I began thinking about going abroad for university. My cousins, who are members of the Church, encouraged me to consider BYU. After I graduated from high school at 17, I visited BYU in Utah. Being on campus gave me a strong feeling that I should take the missionary lessons and do my own research. As I met with the missionaries and read the Book of Mormon, I began to feel fulfilled and find a clearer sense of direction and purpose.",
+    "scriptureConnections": [
+      {
+        "reference": "Alma 32:27–43",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng",
+        "note": "Alma compares faith to a seed: we give the word a place, then patiently nourish it and notice whether it begins to grow. As I explored the Book of Mormon, that image reminds me of how my testimony began to grow over time."
+      }
+    ],
+    "question": "When have you felt drawn to understand God or your purpose more deeply? What helped you recognize or explore that feeling?",
+    "practice": "Talk with people whose faith experiences differ from yours. Listen with curiosity, ask respectful questions, and make time to explore what you believe through your own study and reflection."
+  },
+  {
+    "id": "believing-with-questions",
+    "number": "02",
+    "sticker": "FAITH & QUESTIONS",
+    "title": "How do I keep believing when I have questions?",
+    "subtitle": "A question about staying connected",
+    "tagline": "faith and questions can grow together",
+    "teaser": "Having questions doesn’t mean I have to stop seeking Christ.",
+    "image": "/images/jesus-statue-reflection.jpeg",
+    "alt": "Mimi looking up at a statue of Jesus Christ.",
+    "caption": "A moment to remember Christ.",
+    "perspective": "Having questions doesn’t mean I have to stop seeking Christ. I try to take my questions to God in prayer. Going to the temple has given me a sacred place to feel close to the gospel and Christ, even when I don’t receive a clear answer right away. I leave feeling more peaceful and grounded.",
+    "scriptureConnections": [
+      {
+        "reference": "Alma 32:21–29",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng",
+        "note": "Alma teaches that faith and perfect knowledge are not the same. Faith can begin as hope, and understanding can grow with experience."
+      },
+      {
+        "reference": "Ether 2:19–25",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/2?lang=eng",
+        "note": "The brother of Jared brings a concern about light in the barges to the Lord, and the Lord invites him to consider what could help."
+      },
+      {
+        "reference": "Ether 3:1–6",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=eng",
+        "note": "He acts on an idea and prays for the Lord’s help. His story is not exactly the same as mine, but it shows someone bringing a concern to God and acting while seeking help."
+      }
+    ],
+    "question": "When you have a question about faith, what helps you stay connected to God while you keep seeking understanding?",
+    "practice": "Find a place where you feel peaceful and can reflect, pray, read, or write about your questions. For me, that place is the temple; for someone else, it might be another quiet or sacred place where they feel close to God."
+  }
+]

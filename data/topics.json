@@ -1,0 +1,140 @@
+[
+  {
+    "id": "first-spark",
+    "number": "01",
+    "sticker": "FIRST BYU VISIT",
+    "title": "My first visit to BYU",
+    "subtitle": "The first time I visited BYU",
+    "tag": "I’m curious",
+    "image": "/images/first-byu-visit.jpeg",
+    "alt": "Miranda standing beside the Richard Young statue during her first visit to BYU.",
+    "caption": "My first visit to BYU, after graduating high school at 17.",
+    "scripture": "Alma 32:27–28",
+    "scriptureNote": "Alma invites people to make room for a small beginning of faith and notice what happens as they nourish it.",
+    "perspective": "The first time I visited BYU was one of the moments when I started becoming interested in the Church. Looking back, I can see it as an early step in a story that kept unfolding.",
+    "question": "What small curiosity or question might be worth following?",
+    "practice": "Write down one honest question. Read a few Book of Mormon verses connected to it and notice what you want to learn next."
+  },
+  {
+    "id": "missionaries",
+    "number": "03",
+    "sticker": "MISSIONARY LESSONS",
+    "title": "Meeting the missionaries",
+    "subtitle": "Meeting the missionaries",
+    "tag": "I’m learning",
+    "image": "/images/missionary-meeting-book-of-mormon.jpeg",
+    "alt": "Miranda with friends holding a Book of Mormon during a winter outing.",
+    "caption": "Learning with people who were part of my early faith journey.",
+    "scripture": "Alma 17:2–3",
+    "scriptureNote": "The sons of Mosiah strengthen their spiritual understanding through scripture study, prayer, and effort before they teach.",
+    "perspective": "Meeting the missionaries became part of how I started learning about Jesus Christ and the Book of Mormon. Their visits gave me room to ask questions and keep discovering for myself.",
+    "question": "Who has helped you feel safe enough to ask a sincere question?",
+    "practice": "Thank someone who has helped you learn, or make space this week to listen carefully to another person’s questions."
+  },
+  {
+    "id": "first-sunday",
+    "number": "02",
+    "sticker": "GETTING READY",
+    "title": "My first church outfit",
+    "subtitle": "Getting ready for church before my baptism",
+    "tag": "I’m taking a step",
+    "image": "/images/first-sunday-outfit.jpeg",
+    "alt": "A mirror photo in the outfit Miranda wore when she first dressed up to attend church around her baptism.",
+    "caption": "Getting ready for church — a small, memorable first.",
+    "scripture": "1 Nephi 11:17",
+    "scriptureNote": "Nephi responds with humility as he learns about God’s love for His children.",
+    "perspective": "This photo takes me back to the first time I dressed up to go to church before I was baptized. It marks a real step in my journey, even while I was still learning what discipleship would mean for me.",
+    "question": "What is one next step that feels meaningful and possible for you right now?",
+    "practice": "Choose one small step toward Christ this week. It could be attending, asking a question, praying, or reading a few verses."
+  },
+  {
+    "id": "baptism",
+    "number": "04",
+    "sticker": "BAPTISM DAY",
+    "title": "My baptism",
+    "subtitle": "My baptism",
+    "tag": "I’m choosing Christ",
+    "image": "/images/baptism-family.jpeg",
+    "alt": "Miranda standing with her parents after her baptism.",
+    "caption": "A baptism day I shared with my family.",
+    "extraImages": [
+      "/images/baptism-with-missionaries.jpeg"
+    ],
+    "extraAlt": [
+      "Miranda with the missionaries and others after her baptism."
+    ],
+    "scripture": "Mosiah 18:8–10",
+    "scriptureNote": "Alma teaches that baptism includes a covenant to follow Christ and care for one another.",
+    "perspective": "Baptism was an important milestone in my relationship with Jesus Christ. It did not mean I had everything figured out; it marked a beginning and a commitment to keep learning how to follow Him.",
+    "question": "What does choosing to follow Christ look like in an ordinary week?",
+    "practice": "Read Mosiah 18:8–10 and choose one way to comfort, support, or remember someone this week."
+  },
+  {
+    "id": "conference",
+    "number": "05",
+    "sticker": "GENERAL CONFERENCE",
+    "title": "General Conference with friends",
+    "subtitle": "My first visit to the Conference Center and General Conference",
+    "tag": "I’m listening",
+    "image": "/images/conference-center-visit.jpeg",
+    "alt": "Miranda with friends outside the Conference Center on a first visit.",
+    "caption": "Outside the Conference Center with friends.",
+    "extraImages": [
+      "/images/first-general-conference.jpeg",
+      "/images/conference-center-another-visit-1.jpeg"
+    ],
+    "extraAlt": [
+      "Miranda and a friend inside the Conference Center during General Conference.",
+      "Miranda with friends outside the Conference Center during another General Conference visit."
+    ],
+    "scripture": "2 Nephi 32:3",
+    "scriptureNote": "Nephi teaches that the words of Christ can guide people in the next steps of their journey.",
+    "perspective": "Going to the Conference Center for the first time and seeing General Conference for the first time were new experiences for me. They became part of learning how a faith community gathers to listen and look toward Christ. These photos are from other General Conference visits with friends.",
+    "question": "What message or idea has helped you feel closer to Christ lately?",
+    "practice": "Listen to a message about Jesus Christ. Write down one idea you want to remember or try.",
+    "extraCaptions": [
+      "Another General Conference visit with friends.",
+      "A later Conference Center visit."
+    ]
+  },
+  {
+    "id": "temple",
+    "number": "06",
+    "sticker": "MANTI TEMPLE",
+    "title": "At the Manti Temple",
+    "subtitle": "My first temple visit and my endowment at the Manti Temple",
+    "tag": "I’m continuing",
+    "image": "/images/manti-temple-endowment-1.jpeg",
+    "alt": "Mimi and a friend standing outside the Manti Temple.",
+    "caption": "At the Manti Temple with a friend.",
+    "scripture": "2 Nephi 31:20",
+    "scriptureNote": "Nephi describes pressing forward with faith in Christ and hope in His promises.",
+    "perspective": "Going to the temple for the first time became another important milestone in my faith journey. My conversion is part of my story, and I am still learning and growing as a disciple now. Later, about a year after I was baptized, my mom went with me to buy my temple dress for my endowment. It was special to have her there with me as I took that next step. These photos are from the Manti Temple.",
+    "question": "What is one way you hope to keep moving toward Christ?",
+    "practice": "Name a next step that feels honest and manageable. Take it with patience, and give yourself room to keep learning.",
+    "extraImages": [
+      "/images/manti-temple-endowment-2.jpeg",
+      "/images/manti-temple-endowment-3.jpeg",
+      "/images/manti-temple-endowment-4.jpeg",
+      "/images/temple-wedding-celebration.jpeg",
+      "/images/temple-friends-group2.jpeg",
+      "/images/friend-at-temple.jpeg"
+    ],
+    "extraAlt": [
+      "Miranda and a loved one taking a selfie outside the Manti Temple.",
+      "The Manti Temple on a clear day.",
+      "Miranda embracing a loved one outside the Manti Temple.",
+      "Friends gathered outside a temple for a celebration.",
+      "Mimi with friends outside a temple.",
+      "Mimi with a friend outside a temple."
+    ],
+    "extraCaptions": [
+      "A photo outside the Manti Temple.",
+      "The Manti Temple.",
+      "Sharing a moment outside the temple.",
+      "a celebration outside the temple",
+      "with friends at the temple",
+      "a temple visit with a friend"
+    ]
+  }
+]
